@@ -5,8 +5,8 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "start": "node api.js && nodemon index.js",
-    "dev": "node api.js && nodemon index.js",
+    "start": "node initiate && nodemon index.js",
+    "dev": "node initiate && nodemon index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [
